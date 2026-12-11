@@ -150,6 +150,14 @@
     <ClInclude Include="globals.h" />
     <ClInclude Include="helper.h" />
     <ClInclude Include="network.h" />
+    <ClInclude Include="resource.h" />
+    <ClInclude Include="resource1.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="wdf.rc" />
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="anicon.ico" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
