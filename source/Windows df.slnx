@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="wdf/wdf.vcxproj" />
+  <Project Path="wdf/wdf.vcxproj" Id="2540a051-ed6a-4799-954a-162723e72ca4" />
 </Solution>
